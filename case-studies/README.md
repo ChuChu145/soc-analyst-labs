@@ -1,90 +1,14 @@
-# 📂 SOC Case Studies – Advanced Alert Investigations
+# SOC Case Studies
 
-## 📌 Overview
+Choose a report by the skill you want to review. All six case studies describe simulated training work.
 
-This folder contains advanced Security Operations Center (SOC) alert triage case studies conducted using a simulated SIEM environment.
+| Case study | Analysis focus |
+| --- | --- |
+| [Splunk Network Log Onboarding & Normalisation](./splunk-network-log-normalisation/README.md) | Data ingestion, multiline event boundaries, custom field extraction and validation (spoiler-free). |
+| [Phishing Infrastructure Investigation](./Phishing-Infrastructure-Investigation.md) | Attachment decoding, infrastructure analysis, credential-harvesting indicators and ATT&CK mapping. |
+| [Suspicious Updater Malware Triage](./Malware-Triage.md) | Static file analysis, suspicious strings, encoded URLs and endpoint alert correlation. |
+| [Phishing Email Investigation](./Phishing-Email-Investigation.md) | Email-source analysis, attachment hashing and reputation checks. |
+| [SMTP PCAP Analysis](./PCAP-Analysis.md) | SMTP response analysis, Wireshark and mail attachment identification. |
+| [Malicious URL Connection Attempt (Blocked)](./malicious-url-blocked.md) | Network traffic context, reputation checks, firewall enforcement and impact assessment. |
 
-These case studies build upon the foundational alert triage exercises in the main repository and demonstrate a deeper level of investigation, including:
-
-- Log correlation across multiple data sources  
-- Threat intelligence validation  
-- Phishing and web-based attack analysis  
-- Clear incident classification and reporting  
-
----
-
-## 🎯 Purpose
-
-The goal of these case studies is to simulate real-world SOC analyst workflows by:
-
-- Investigating alerts beyond surface-level indicators  
-- Validating threats using supporting evidence  
-- Determining impact based on log data  
-- Producing structured, professional incident reports  
-
----
-
-## 🧠 Skills Demonstrated
-
-- SIEM log analysis  
-- Phishing detection and investigation  
-- Network traffic analysis (IP, ports, protocols)  
-- Threat intelligence usage  
-- Incident classification (True Positive / False Positive)  
-- Risk and impact assessment  
-
----
-
-## 📁 Case Studies Included
-
-* [PCAP Analysis](./PCAP-Analysis.md)
-
-* [Phishing Email Investigation](./Phishing-Email-Investigation.md)
-
-* [Phishing Infrastructure Investigation](./Phishing-Infrastructure-Investigation.md)
-
-* [Malicious URL Connection Attempt (Blocked)](./malicious-url-blocked.md)
-
-* [Splunk Network Log Onboarding, Normalisation & Analysis](./splunk-network-log-normalisation/README.md)
-
-
-
-
----
-
-## 🔍 Methodology
-
-Each case study follows a structured investigation process:
-
-1. Review alert details  
-2. Extract key indicators (IP, domain, URL)  
-3. Validate indicators using threat intelligence  
-4. Correlate logs across data sources (email, proxy, firewall)  
-5. Assess impact and determine classification  
-6. Recommend appropriate actions  
-
----
-
-## 📊 Key Concepts Highlighted
-
-- **URL Shorteners** as a phishing technique  
-- **Domain Impersonation** (e.g. lookalike domains)  
-- **Blocked vs Successful Connections**  
-- Importance of **log correlation in determining impact**  
-
----
-
-## 🚀 Progression from Previous Work
-
-Compared to earlier alert triage exercises in this repository, these case studies demonstrate:
-
-- More detailed analysis and reasoning  
-- Improved use of SIEM queries  
-- Better structured reporting  
-- Stronger focus on real-world attack techniques  
-
----
-
-## 🧠 Analyst Note
-
-These case studies are designed to reflect real SOC workflows, where identifying threats is only part of the process. Understanding context, validating impact, and clearly communicating findings are equally important in effective security operations.
+[All SOC labs and investigations](../README.md) · [GitHub profile](https://github.com/ChuChu145)
