@@ -23,6 +23,7 @@ To simulate real-world security investigations and document the process of ident
 * [Phishing Email Investigation](./case-studies/Phishing-Email-Investigation.md)
 * [Phishing Infrastructure Investigation](./case-studies/Phishing-Infrastructure-Investigation.md)
 * [Malicious URL Investigation](./case-studies/malicious-url-blocked.md)
+* [Splunk Network Log Onboarding, Normalisation & Analysis](./case-studies/splunk-network-log-normalisation/README.md)
 
 ## 🛠️ Skills Demonstrated
 

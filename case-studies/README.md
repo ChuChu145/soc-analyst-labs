@@ -45,6 +45,8 @@ The goal of these case studies is to simulate real-world SOC analyst workflows b
 
 * [Malicious URL Connection Attempt (Blocked)](./malicious-url-blocked.md)
 
+* [Splunk Network Log Onboarding, Normalisation & Analysis](./splunk-network-log-normalisation/README.md)
+
 
 
 
